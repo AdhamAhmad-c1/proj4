@@ -1,0 +1,62 @@
+
+@media (max-width: 992px) {
+    .container {
+        width: 100%;
+    }
+    .nav-bar {
+        padding: 1rem 80px;
+    }
+    h1 {
+        font-size: 42px;
+    }
+    h2 {
+        font-size: 28px;
+    }
+    .categories {
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    }
+    .menu{
+        display: block;
+    }
+    .nav-bar ul{
+        display: none;
+    }
+    .nav-bar{
+        background-color: white;
+    }
+    .nav-bar p { 
+        color: black;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+    }
+    .nav-bar {
+        padding: 1rem 20px;
+        position: relative;
+    }
+    h1 {
+        font-size: 32px;
+    }
+    h2 {
+        font-size: 24px;
+    }
+    ul {
+        flex-direction: column; 
+        gap: 15px;
+    }
+    .categories {
+        grid-template-columns: 1fr;
+    }
+    .contact-form {
+        max-width: 100%;
+        padding: 0 1rem;
+    }
+    .contact-form input,
+    .contact-form textarea,
+    .contact-form button {
+        font-size: 0.9rem;
+    }
+}
