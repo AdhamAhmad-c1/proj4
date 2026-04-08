@@ -5,68 +5,73 @@
     <meta name="keyword" content="HTML,CSS,CS,ADHAM,AHMAD,ADHAM AHMAD" />
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bootsrap</title>
+    <title>Bootstrap</title>
     <link rel="icon" href="./assets/img/crown.jpg" />
-    <link rel="stylesheet" href="./assets/css/base.css"/>
+    <link rel="stylesheet" href="./assets/css/base.css" />
     <link rel="stylesheet" href="./assets/css/main.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
 </head>
 
 
 <body>
     <header class="nav-bar container row">
-        <p>Start Bootstrap</p>
-        <img class="menu" src="./assets/img/Menu.svg"/>
+        <a href="#home">Start Bootstrap</a>
+        <img class="menu" src="./assets/img/Menu.svg" />
         <ul>
-            <li>About</li>
-            <li>Services</li>
-            <li>Portolio</li>
-            <li>Contact</li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
         </ul>
     </header>
-    <section>
+    <section id="home">
         <div class="hero grid container justify-center align-center">
             <div class="hero-content container">
                 <h1 class="orange-line mb-4">Your Favorite Place for Free Bootstrap Theems</h1>
-                <p class="mb-6">Start Bootstrap can help you build better websites using the Bootstrap framework! Just download a theme and start customizing, no strings attached!</p>
+                <p class="mb-6">Start Bootstrap can help you build better websites using the Bootstrap framework! Just
+                    download a theme and start customizing, no strings attached!</p>
                 <button class="button-orange">FIND OUT MORE</button>
             </div>
-        </div>  
+        </div>
         </div>
     </section>
-    <section class="bg-orange grid justify-center align-center">
+    <section id="about" class="bg-orange grid justify-center align-center">
         <div class="middle justify-center align-center d-flex flex-column container ptb-20">
             <h2 class="mb-4 white-line white ">We've got what you need!</h2>
-            <p class="mb-6 l-white">Start Bootstrap has everything you need to get your new website up and running in no time! Choose one of our open source, free to download, and easy to use themes! No strings attached!</p>
+            <p class="mb-6 l-white">Start Bootstrap has everything you need to get your new website up and running in no
+                time! Choose one of our open source, free to download, and easy to use themes! No strings attached!</p>
             <button class="button-white">GET STARTED!</button>
         </div>
     </section>
-    <section>
+    <section id="services">
         <div class="grid align-center plr-20persent">
             <h2 class="mb-5 orange-line">At Your Service</h2>
             <div class="row-grid">
                 <div class="justify-center align-center d-flex flex-column">
-                    <img src="./assets/img/jewel.png"/>
+                    <img src="./assets/img/jewel.png" />
                     <h3 class="ptb-3">Sturdy Themes</h3>
                     <p class="grey">Our themes are updated regularly to keep them bug free!</p>
                 </div>
                 <div class="justify-center align-center d-flex flex-column">
-                    <img src="./assets/img/pc.png"/>
+                    <img src="./assets/img/pc.png" />
                     <h3 class="ptb-3">Up to Date</h3>
                     <p class="grey">All dependencies are kept current to keep things fresh.</p>
                 </div>
                 <div class="justify-center align-center d-flex flex-column">
-                    <img src="./assets/img/internet.png"/>
+                    <img src="./assets/img/internet.png" />
                     <h3 class="ptb-3">Ready to Publish</h3>
                     <p class="grey">You can use this design as is, or you can make changes!</p>
                 </div>
                 <div class="justify-center align-center d-flex flex-column">
-                    <img src="./assets/img/heart.png"/>
+                    <img src="./assets/img/heart.png" />
                     <h3 class="ptb-3">Made with Love</h3>
                     <p class="grey">Is it really open source if it's not made with love?</p>
                 </div>
@@ -74,44 +79,44 @@
             </div>
         </div>
     </section>
-    <section class="categories">
+    <section id="portfolio" class="categories">
         <div class="category">
-            <img src="./assets/img/1.jpg"/>
+            <img src="./assets/img/1.jpg" />
             <div class="details justify-center align-center d-flex flex-column">
                 <p class="grey">CATEGORY</p>
                 <p class="project-name 1-white">Project Name</p>
             </div>
         </div>
         <div class="category">
-            <img src="./assets/img/2.jpg"/>
+            <img src="./assets/img/2.jpg" />
             <div class="details justify-center align-center d-flex flex-column">
                 <p class="grey">CATEGORY</p>
                 <p class="project-name 1-white">Project Name</p>
             </div>
         </div>
         <div class="category">
-            <img src="./assets/img/3.jpg"/>
+            <img src="./assets/img/3.jpg" />
             <div class="details justify-center align-center d-flex flex-column">
                 <p class="grey">CATEGORY</p>
                 <p class="project-name 1-white">Project Name</p>
             </div>
         </div>
         <div class="category">
-            <img src="./assets/img/4.jpg"/>
+            <img src="./assets/img/4.jpg" />
             <div class="details justify-center align-center d-flex flex-column">
                 <p class="grey">CATEGORY</p>
                 <p class="project-name 1-white">Project Name</p>
             </div>
         </div>
         <div class="category">
-            <img src="./assets/img/5.jpg"/>
+            <img src="./assets/img/5.jpg" />
             <div class="details justify-center align-center d-flex flex-column">
                 <p class="grey">CATEGORY</p>
                 <p class="project-name 1-white">Project Name</p>
             </div>
         </div>
         <div class="category">
-            <img src="./assets/img/6.jpg"/>
+            <img src="./assets/img/6.jpg" />
             <div class="details justify-center align-center d-flex flex-column">
                 <p class="grey">CATEGORY</p>
                 <p class="project-name 1-white">Project Name</p>
@@ -119,22 +124,23 @@
         </div>
     </section>
     <section class="bg-black">
-        <div class="justify-center align-center d-flex flex-column plr-20persent"> 
-        <h2 class="white mb-5">Free Download at Start Bootstrap!</h2>
-        <button class="button-white">DOWNLOAD NOW!</button>
+        <div class="justify-center align-center d-flex flex-column plr-20persent">
+            <h2 class="white mb-5">Free Download at Start Bootstrap!</h2>
+            <button class="button-white">DOWNLOAD NOW!</button>
         </div>
     </section>
-    <section class="submission">
+    <section id="contact" class="submission">
         <h2 class="orange-line mtb-5">Let's Get In Touch!</h2>
         <div class="container justify-center align-center d-flex flex-column ">
-        <p class="grey text-center mb-5">Ready to start your next project with us? Send us a messages and we will get back to you as soon as possible!</p>
-        <form class="contact-form">
-        <input type="text" placeholder="Full name">
-        <input type="email" placeholder="Email address">
-        <input type="tel" placeholder="Phone number">
-        <textarea placeholder="Message"></textarea>
-        <button type="submit">Submit</button>
-        </form>
+            <p class="grey text-center mb-5">Ready to start your next project with us? Send us a messages and we will
+                get back to you as soon as possible!</p>
+            <form class="contact-form">
+                <input type="text" placeholder="Full name">
+                <input type="email" placeholder="Email address">
+                <input type="tel" placeholder="Phone number">
+                <textarea placeholder="Message"></textarea>
+                <button type="submit">Submit</button>
+            </form>
         </div>
     </section>
 </body>
