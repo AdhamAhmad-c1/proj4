@@ -192,13 +192,14 @@ h1{
     display: block;
 }
 .submission .container{
-    width: calc(100% - 70%);
+    max-width: 500px;
+    width: 100%;
 }
 .contact-form {
     display: flex;
     flex-direction: column;
     gap: 1rem;
-    max-width: 500px;
+    width: 100%;
     margin: 0 auto;
 }
 
